@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Patient</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>Add Patient</h2>
+
+<form method="POST">
+
+<input type="text" name="name" placeholder="Patient Name" required>
+
+<input type="number" name="age" placeholder="Age" required>
+
+<select name="gender">
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<input type="text" name="disease" placeholder="Disease">
+
+<input type="text" name="doctor" placeholder="Doctor">
+
+<textarea name="prescription" placeholder="Prescription"></textarea>
+
+<button type="submit">Save</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

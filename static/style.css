@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+/* =========================
+LOGIN PAGE
+========================= */
+
+.login-body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1974&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+
+.login-box{
+    width:400px;
+    background:rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+    box-shadow:0px 10px 30px rgba(0,0,0,0.3);
+}
+
+.login-box h1{
+    text-align:center;
+    color:#007bff;
+    margin-bottom:25px;
+    font-size:36px;
+}
+
+/* =========================
+INPUTS
+========================= */
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:14px;
+    margin:12px 0;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#f1f1f1;
+    font-size:15px;
+}
+
+textarea{
+    height:120px;
+}
+
+/* =========================
+BUTTONS
+========================= */
+
+button{
+    width:100%;
+    padding:14px;
+    background:linear-gradient(45deg,#007bff,#00c6ff);
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0px 5px 15px rgba(0,123,255,0.4);
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+.navbar{
+    background:linear-gradient(45deg,#007bff,#00c6ff);
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar h2{
+    font-size:30px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    background:rgba(255,255,255,0.2);
+    padding:10px 20px;
+    border-radius:10px;
+}
+
+/* =========================
+DASHBOARD
+========================= */
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:40px;
+    justify-content:center;
+}
+
+.card{
+    width:280px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card::before{
+    content:'';
+    position:absolute;
+    width:100%;
+    height:8px;
+    background:linear-gradient(45deg,#007bff,#00c6ff);
+    top:0;
+    left:0;
+}
+
+.card h3{
+    margin-top:20px;
+    margin-bottom:20px;
+    font-size:24px;
+    color:#333;
+}
+
+.card p{
+    color:#777;
+    margin-bottom:20px;
+}
+
+.card a{
+    display:inline-block;
+    padding:12px 25px;
+    background:linear-gradient(45deg,#007bff,#00c6ff);
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.card a:hover{
+    box-shadow:0px 5px 15px rgba(0,123,255,0.4);
+}
+
+/* =========================
+FORM BOX
+========================= */
+
+.form-box{
+    width:550px;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-box h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#007bff;
+    font-size:32px;
+}
+
+/* =========================
+TABLES
+========================= */
+
+table{
+    width:95%;
+    margin:40px auto;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.1);
+}
+
+table th{
+    background:linear-gradient(45deg,#007bff,#00c6ff);
+    color:white;
+    padding:15px;
+}
+
+table td{
+    padding:14px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+table tr:hover{
+    background:#f2f8ff;
+}
+
+/* =========================
+HEADINGS
+========================= */
+
+h1{
+    text-align:center;
+    margin-top:30px;
+    color:#007bff;
+    font-size:36px;
+}
+
+/* =========================
+BUTTON LINKS
+========================= */
+
+.add-btn{
+    display:block;
+    width:200px;
+    margin:20px auto;
+    text-align:center;
+    padding:12px;
+    background:linear-gradient(45deg,#28a745,#5dd879);
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    padding:8px 14px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+/* =========================
+ERROR MESSAGE
+========================= */
+
+.error{
+    text-align:center;
+    color:red;
+    margin-bottom:15px;
+}

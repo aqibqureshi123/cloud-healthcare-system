@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Users</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>System Users</h1>
+
+<a href="/add_user" class="add-btn">
+Add New User
+</a>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Username</th>
+<th>Password</th>
+<th>Role</th>
+</tr>
+
+{% for row in users %}
+
+<tr>
+
+<td>{{ row[0] }}</td>
+<td>{{ row[1] }}</td>
+<td>{{ row[2] }}</td>
+<td>{{ row[3] }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
